@@ -1,0 +1,491 @@
+.services-page {
+    overflow-x: clip;
+    color: var(--primary-dark);
+}
+
+.main-header .close-menu-btn,
+.main-header .mobile-toggle {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+    color: var(--primary-dark);
+    font-size: 26px;
+    line-height: 1;
+    appearance: none;
+    -webkit-appearance: none;
+    box-shadow: none;
+}
+
+.services-intro {
+    padding: 58px 0 42px;
+}
+
+.services-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 24px;
+    color: var(--text-gray);
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.services-breadcrumb a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.services-breadcrumb a:hover {
+    color: var(--primary-dark);
+}
+
+.services-intro-row,
+.services-support-heading,
+.services-process-heading,
+.services-faq-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 48px;
+}
+
+.services-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text-gray);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.services-dot {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 50%;
+    background: var(--accent-green);
+}
+
+.services-intro h2 {
+    margin-top: 15px;
+    font-size: 46px;
+    line-height: 1.08;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.services-intro-copy {
+    max-width: 340px;
+    margin-bottom: 5px;
+    color: var(--text-gray);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.services-list {
+    padding-bottom: 70px;
+}
+
+.service-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.88fr);
+    align-items: center;
+    gap: clamp(35px, 6vw, 78px);
+    padding: 22px 0;
+    border-top: 1px solid #e5e7eb;
+    scroll-margin-top: 110px;
+}
+
+.service-feature:last-child {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.service-feature-reverse .service-feature-image {
+    order: 2;
+}
+
+.service-feature-reverse .service-feature-copy {
+    order: 1;
+}
+
+.service-feature-image {
+    display: block;
+    height: 255px;
+    overflow: hidden;
+    background: #e5e7eb;
+}
+
+.service-feature-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.service-feature-image:hover img {
+    transform: scale(1.04);
+}
+
+.service-feature-copy {
+    padding: 15px 0;
+}
+
+.service-feature-copy h3 {
+    margin-top: 12px;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 500;
+    letter-spacing: -0.7px;
+}
+
+.service-feature-copy > p:not(.services-eyebrow) {
+    max-width: 490px;
+    margin-top: 13px;
+    color: var(--text-gray);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.service-highlights {
+    display: grid;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.service-highlights li {
+    position: relative;
+    padding-left: 17px;
+    color: #4b5563;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.service-highlights li::before {
+    position: absolute;
+    left: 0;
+    color: #65a30d;
+    content: '✓';
+    font-weight: 700;
+}
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding-bottom: 4px;
+    color: var(--primary-dark);
+    border-bottom: 1px solid #cbd5e1;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.service-link:hover {
+    color: #65a30d;
+    border-color: #65a30d;
+}
+
+.service-link i {
+    color: #65a30d;
+    font-size: 11px;
+    transition: transform 0.2s ease;
+}
+
+.service-link:hover i {
+    transform: translateX(3px);
+}
+
+.services-support {
+    padding: 58px 0 62px;
+    background: #f5f6f2;
+    scroll-margin-top: 100px;
+}
+
+.services-support-heading {
+    margin-bottom: 25px;
+}
+
+.services-support-heading h2,
+.services-process-heading h2,
+.services-faq-heading h2 {
+    margin-top: 12px;
+    font-size: 34px;
+    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.services-support-heading > p,
+.services-process-heading > p,
+.services-faq-heading > p {
+    max-width: 330px;
+    margin-bottom: 3px;
+    color: var(--text-gray);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.services-support-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.services-support-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    min-height: 170px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e8eae4;
+}
+
+.services-support-icon {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    place-items: center;
+    color: #4d7c0f;
+    background: #eff7e4;
+    border-radius: 50%;
+}
+
+.services-support-icon i {
+    font-size: 15px;
+}
+
+.services-support-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.services-support-card p {
+    max-width: 420px;
+    margin-top: 8px;
+    color: var(--text-gray);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.services-support-card .service-link {
+    margin-top: 13px;
+}
+
+.services-support-note {
+    margin-top: 18px;
+    color: var(--text-gray);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.services-process {
+    padding: 66px 0;
+}
+
+.services-process-heading {
+    margin-bottom: 36px;
+}
+
+.services-process-heading h2 {
+    font-size: 36px;
+}
+
+.services-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.services-process-grid article {
+    padding-top: 15px;
+    border-top: 1px solid #dfe3da;
+}
+
+.services-process-grid article > span {
+    color: #65a30d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.services-process-grid h3 {
+    margin: 15px 0 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.services-process-grid p {
+    color: var(--text-gray);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.services-faq {
+    padding: 58px 0 68px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.services-faq-heading {
+    margin-bottom: 22px;
+}
+
+.services-faq-heading h2 {
+    font-size: 30px;
+}
+
+.services-faq .faq-question {
+    padding: 18px 0;
+    font-size: 15px;
+}
+
+.services-faq .faq-question i {
+    flex: 0 0 auto;
+    margin-left: 20px;
+}
+
+.services-faq .faq-answer p {
+    padding-bottom: 18px;
+    font-size: 13px;
+}
+
+.services-cta {
+    padding-bottom: 75px;
+}
+
+.services-cta .cta-box {
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 1024px) {
+    .service-feature {
+        gap: 35px;
+    }
+
+    .service-feature-image {
+        height: 225px;
+    }
+
+    .services-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 25px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .services-intro {
+        padding: 45px 0 32px;
+    }
+
+    .services-intro-row,
+    .services-support-heading,
+    .services-process-heading,
+    .services-faq-heading {
+        display: block;
+    }
+
+    .services-intro h2 {
+        font-size: 36px;
+    }
+
+    .services-intro-copy,
+    .services-support-heading > p,
+    .services-process-heading > p,
+    .services-faq-heading > p {
+        max-width: 520px;
+        margin-top: 13px;
+    }
+
+    .services-list {
+        padding-bottom: 48px;
+    }
+
+    .service-feature {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 0 26px;
+    }
+
+    .service-feature-reverse .service-feature-image,
+    .service-feature-reverse .service-feature-copy {
+        order: initial;
+    }
+
+    .service-feature-image {
+        height: 260px;
+    }
+
+    .service-feature-copy {
+        padding: 0;
+    }
+
+    .service-feature-copy h3 {
+        font-size: 24px;
+    }
+
+    .services-support,
+    .services-process,
+    .services-faq {
+        padding: 48px 0;
+    }
+
+    .services-support-heading,
+    .services-process-heading,
+    .services-faq-heading {
+        margin-bottom: 22px;
+    }
+
+    .services-support-heading h2,
+    .services-process-heading h2 {
+        font-size: 30px;
+    }
+
+    .services-support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-support-card {
+        min-height: 0;
+    }
+
+    .services-cta {
+        padding-bottom: 55px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .services-intro h2 {
+        font-size: 30px;
+    }
+
+    .service-feature-image {
+        height: 215px;
+    }
+
+    .services-support-card {
+        gap: 13px;
+        padding: 18px 15px;
+    }
+
+    .services-support-heading h2,
+    .services-process-heading h2,
+    .services-faq-heading h2 {
+        font-size: 27px;
+    }
+
+    .services-process-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .services-faq .faq-question {
+        font-size: 14px;
+    }
+}

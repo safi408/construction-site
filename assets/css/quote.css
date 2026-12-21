@@ -1,0 +1,373 @@
+.quote-page .close-menu-btn,
+.quote-page .mobile-toggle {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--primary-dark);
+    font-size: 26px;
+    line-height: 1;
+    appearance: none;
+}
+
+.quote-intro {
+    padding-top: 45px;
+}
+
+.quote-intro-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 50px;
+}
+
+.quote-intro-heading h2 {
+    margin-top: 12px;
+    font-size: 46px;
+    line-height: 1.03;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.quote-title-break {
+    display: none;
+}
+
+.quote-intro-copy {
+    max-width: 290px;
+    margin: 0 0 5px;
+}
+
+.quote-main-grid {
+    margin-top: 28px;
+}
+
+.quote-form-card {
+    padding: 23px;
+}
+
+.quote-form-card .contact-form-heading {
+    margin-bottom: 18px;
+}
+
+.quote-form-card .contact-fields-grid {
+    gap: 12px 13px;
+}
+
+.quote-form-card .contact-field input,
+.quote-form-card .contact-field select {
+    min-height: 39px;
+}
+
+.quote-form-card .contact-field textarea {
+    min-height: 90px;
+}
+
+.quote-upload-area {
+    display: flex;
+    min-height: 92px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px;
+    color: var(--primary-dark);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px dashed #b7c0ad;
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.quote-upload-area:hover {
+    background: #fff;
+    border-color: var(--accent-green);
+}
+
+.quote-upload-area > i {
+    color: #65a30d;
+    font-size: 16px;
+}
+
+.quote-upload-area strong {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.quote-upload-area span,
+.quote-upload-note {
+    color: var(--text-gray);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.quote-image-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+.quote-image-input:focus-visible + .quote-upload-note {
+    outline: 2px solid var(--accent-green);
+    outline-offset: 3px;
+}
+
+.quote-upload-note {
+    margin-top: 7px;
+}
+
+.quote-file-list {
+    display: grid;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.quote-file-list li {
+    overflow-wrap: anywhere;
+    color: #4b5563;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.quote-form-card .contact-form-actions {
+    align-items: center;
+    margin-top: 16px;
+}
+
+.quote-direct > p {
+    max-width: 370px;
+}
+
+.quote-reassurances {
+    display: grid;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.quote-reassurances p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #4b5563;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.quote-reassurances i {
+    margin-top: 2px;
+    color: #65a30d;
+    font-size: 11px;
+}
+
+.quote-direct .contact-direct-photo {
+    height: 125px;
+    margin-top: 20px;
+}
+
+.quote-next-steps {
+    padding: 45px 0 52px;
+    background: #f5f6f2;
+}
+
+.quote-next-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 45px;
+    margin-bottom: 22px;
+}
+
+.quote-next-heading h2 {
+    max-width: 620px;
+    margin-top: 10px;
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+.quote-next-heading > p {
+    max-width: 280px;
+    color: var(--text-gray);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.quote-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border: 1px dashed #94a3b8;
+}
+
+.quote-steps-grid article {
+    min-height: 125px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.quote-steps-grid article + article {
+    border-left: 1px dashed #cbd5e1;
+}
+
+.quote-steps-grid article > span {
+    color: #65a30d;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.quote-steps-grid h3 {
+    margin: 12px 0 7px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quote-steps-grid p {
+    max-width: 300px;
+    color: var(--text-gray);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.quote-location {
+    padding-top: 58px;
+    padding-bottom: 58px;
+}
+
+.quote-location .contact-location-image {
+    height: 250px;
+}
+
+.quote-faq {
+    padding-top: 45px;
+    padding-bottom: 55px;
+}
+
+.quote-faq .contact-faq-heading {
+    margin-bottom: 15px;
+}
+
+.quote-faq .contact-faq-heading h2 {
+    font-size: 27px;
+}
+
+.quote-faq-accordion .faq-question {
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.quote-faq-accordion .faq-answer p {
+    padding-bottom: 14px;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 1024px) {
+    .quote-main-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.8fr);
+        gap: 30px;
+    }
+
+    .quote-form-card {
+        padding: 20px;
+    }
+
+    .quote-form-card .contact-form-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .quote-intro {
+        padding-top: 40px;
+        padding-bottom: 52px;
+    }
+
+    .quote-intro-heading {
+        display: block;
+    }
+
+    .quote-intro-heading h2 {
+        font-size: 36px;
+    }
+
+    .quote-title-break {
+        display: initial;
+    }
+
+    .quote-intro-copy {
+        max-width: 480px;
+        margin-top: 14px;
+    }
+
+    .quote-main-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 25px;
+    }
+
+    .quote-direct .contact-direct-photo {
+        height: 180px;
+    }
+
+    .quote-next-steps {
+        padding: 42px 0;
+    }
+
+    .quote-next-heading {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .quote-next-heading > p {
+        margin-top: 10px;
+    }
+
+    .quote-steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-steps-grid article {
+        min-height: 0;
+    }
+
+    .quote-steps-grid article + article {
+        border-top: 1px dashed #cbd5e1;
+        border-left: 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .quote-intro-heading h2 {
+        font-size: 30px;
+    }
+
+    .quote-form-card {
+        padding: 18px 16px;
+    }
+
+    .quote-form-card .contact-fields-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-form-card .contact-field-full {
+        grid-column: auto;
+    }
+
+    .quote-form-card .contact-form-actions {
+        align-items: stretch;
+    }
+
+    .quote-form-card .contact-submit {
+        width: 100%;
+    }
+
+    .quote-next-heading h2 {
+        font-size: 24px;
+    }
+}

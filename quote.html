@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request a free construction quote from Fortis. Tell us about your residential or commercial project in Melbourne.">
+    <title>Request a Free Quote | Fortis Construction</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="assets/css/quote.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-left">
+                <span>Residential &amp; commercial construction - Melbourne, VIC</span>
+            </div>
+            <div class="top-right">
+                <span>hello@fortisconstruction.example</span>
+                <span class="divider">|</span>
+                <span>03 9000 0000 - Sample contact details</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <a href="index.html" class="logo" aria-label="Fortis Construction home">
+                <img src="assets/img/logo.svg" alt="" class="header-logo-img">
+                <div class="logo-text">
+                    <h1>FORTIS</h1>
+                    <span>CONSTRUCTION</span>
+                </div>
+            </a>
+
+            <nav class="navbar" aria-label="Main navigation">
+                <div class="mobile-menu-header">
+                    <a href="index.html" class="logo" aria-label="Fortis Construction home">
+                        <img src="assets/img/logo.svg" alt="" class="header-logo-img">
+                        <div class="logo-text"><h1>FORTIS</h1></div>
+                    </a>
+                    <button class="close-menu-btn" id="close-menu-btn" type="button" aria-label="Close menu">
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="services.html" class="dropbtn dropdown-toggle">
+                            <span>Services</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-content">
+                            <li><a href="service-detail.html#residential">Residential Construction</a></li>
+                            <li><a href="service-detail.html#commercial">Commercial Construction</a></li>
+                            <li><a href="service-detail.html#renovations">Renovations</a></li>
+                            <li><a href="service-detail.html#project-management">Project Management</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="header-cta">
+                    <a href="quote.html#quote-form" class="btn-quote">
+                        Request a free quote <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-menu-btn" type="button" aria-label="Open menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="contact-page quote-page">
+        <section class="contact-intro quote-intro">
+            <div class="container">
+                <div class="quote-intro-heading">
+                    <div>
+                        <p class="contact-eyebrow"><span class="contact-dot"></span> Let's build something lasting</p>
+                        <h2>Request a<br class="quote-title-break"> Free Quote</h2>
+                    </div>
+                    <p class="quote-intro-copy">A few details about your project will help us understand what you need and how we can help.</p>
+                </div>
+
+                <div class="contact-main-grid quote-main-grid">
+                    <section class="contact-form-card quote-form-card" id="quote-form" aria-labelledby="quote-form-title">
+                        <div class="contact-form-heading">
+                            <div>
+                                <span class="contact-section-label">A few details to get started</span>
+                                <h3 id="quote-form-title">Tell us about your project.</h3>
+                            </div>
+                            <span class="contact-form-mark" aria-hidden="true"><i class="fa-regular fa-paper-plane"></i></span>
+                        </div>
+
+                        <form id="quote-request-form">
+                            <div class="contact-fields-grid">
+                                <div class="contact-field">
+                                    <label for="quote-first-name">First name <span aria-hidden="true">*</span></label>
+                                    <input id="quote-first-name" name="firstName" type="text" autocomplete="given-name" placeholder="e.g. Alex" required>
+                                </div>
+                                <div class="contact-field">
+                                    <label for="quote-last-name">Last name <span aria-hidden="true">*</span></label>
+                                    <input id="quote-last-name" name="lastName" type="text" autocomplete="family-name" placeholder="e.g. Morgan" required>
+                                </div>
+                                <div class="contact-field">
+                                    <label for="quote-email">Email address <span aria-hidden="true">*</span></label>
+                                    <input id="quote-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                                </div>
+                                <div class="contact-field">
+                                    <label for="quote-phone">Phone number <span aria-hidden="true">*</span></label>
+                                    <input id="quote-phone" name="phone" type="tel" autocomplete="tel" placeholder="04XX XXX XXX" required>
+                                </div>
+                                <div class="contact-field">
+                                    <label for="quote-company">Company (optional)</label>
+                                    <input id="quote-company" name="company" type="text" autocomplete="organization" placeholder="Company name">
+                                </div>
+                                <div class="contact-field">
+                                    <label for="quote-services">Services you're interested in <span aria-hidden="true">*</span></label>
+                                    <select id="quote-services" name="services" required>
+                                        <option value="">Choose a service</option>
+                                        <option>Residential construction</option>
+                                        <option>Commercial construction</option>
+                                        <option>Renovation or extension</option>
+                                        <option>Project management</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="contact-field contact-field-full">
+                                    <label for="quote-message">Message <span aria-hidden="true">*</span></label>
+                                    <textarea id="quote-message" name="message" rows="4" placeholder="Tell us about your project and how we can help." required></textarea>
+                                </div>
+                                <div class="contact-field contact-field-full">
+                                    <label for="quote-images">Upload project images (optional)</label>
+                                    <label class="quote-upload-area" for="quote-images">
+                                        <i class="fa-solid fa-arrow-up-from-bracket" aria-hidden="true"></i>
+                                        <strong>Choose images</strong>
+                                        <span>JPG, PNG, GIF or WEBP · up to 5 images, 5 MB each</span>
+                                    </label>
+                                    <input class="quote-image-input" id="quote-images" name="images" type="file" accept="image/jpeg,image/png,image/gif,image/webp" multiple aria-describedby="quote-upload-note quote-file-list">
+                                    <p class="quote-upload-note" id="quote-upload-note">Images stay on this device in this demo. You’ll need to attach them to the email draft manually.</p>
+                                    <ul class="quote-file-list" id="quote-file-list" aria-live="polite"></ul>
+                                </div>
+                            </div>
+                            <div class="contact-form-actions">
+                                <button class="contact-submit" type="submit">Request my free quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                                <p class="contact-form-note">No obligation, just a conversation about what’s possible.</p>
+                            </div>
+                            <p class="contact-form-status" id="quote-form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </section>
+
+                    <aside class="contact-direct quote-direct" aria-labelledby="quote-direct-title">
+                        <span class="contact-section-label">Want to talk it through?</span>
+                        <h3 id="quote-direct-title">Prefer to speak with us?</h3>
+                        <p>We're happy to chat through your project, answer questions and help you decide on a next step.</p>
+
+                        <a class="contact-detail" href="tel:0390000000">
+                            <span class="contact-detail-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                            <span><small>Call our team</small><strong>03 9000 0000</strong></span>
+                        </a>
+                        <a class="contact-detail" href="mailto:hello@fortisconstruction.example">
+                            <span class="contact-detail-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+                            <span><small>Email us</small><strong>hello@fortisconstruction.example</strong></span>
+                        </a>
+
+                        <div class="quote-reassurances">
+                            <p><i class="fa-solid fa-check" aria-hidden="true"></i> A friendly, no-pressure first conversation</p>
+                            <p><i class="fa-solid fa-check" aria-hidden="true"></i> Clear guidance on what comes next</p>
+                            <p><i class="fa-solid fa-check" aria-hidden="true"></i> Melbourne-based construction team</p>
+                        </div>
+
+                        <div class="contact-direct-photo">
+                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Construction team working together on site">
+                            <span>Real people. Straight answers.</span>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-next-steps">
+            <div class="container">
+                <div class="quote-next-heading">
+                    <div>
+                        <p class="contact-eyebrow"><span class="contact-dot"></span> What to expect</p>
+                        <h2>A considered project begins with a good conversation.</h2>
+                    </div>
+                    <p>No pressure or obligation. Just a clear, helpful place to start.</p>
+                </div>
+                <div class="quote-steps-grid">
+                    <article><span>01</span><h3>We learn about your plans</h3><p>We review your enquiry and get a feel for your priorities and project goals.</p></article>
+                    <article><span>02</span><h3>We talk it through</h3><p>Our team will get in touch to ask questions and understand the details.</p></article>
+                    <article><span>03</span><h3>We outline next steps</h3><p>We'll discuss a suitable way forward and what information might be needed.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-location quote-location">
+            <div class="container contact-location-grid">
+                <div class="contact-location-copy">
+                    <p class="contact-eyebrow"><span class="contact-dot"></span> Based in Melbourne</p>
+                    <h2>Melbourne and beyond.</h2>
+                    <p>We're based in Melbourne and consider selected projects across Victoria. Tell us where your project is located and we'll let you know if we can help.</p>
+                    <a href="https://maps.google.com/?q=Melbourne+VIC" target="_blank" rel="noopener noreferrer" class="contact-location-link">View Melbourne on the map <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </div>
+                <div class="contact-location-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Contemporary home in a leafy Melbourne neighbourhood">
+                    <span>Thoughtful spaces, made for living.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-faq quote-faq">
+            <div class="container">
+                <div class="contact-faq-heading">
+                    <div>
+                        <p class="contact-eyebrow"><span class="contact-dot"></span> Before you get started</p>
+                        <h2>A little more clarity.</h2>
+                    </div>
+                    <p>A few common questions about requesting a quote.</p>
+                </div>
+                <div class="faq-accordion contact-faq-accordion quote-faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="true" aria-controls="quote-faq-answer-1">Is a quote request free and without obligation?<i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                        <div class="faq-answer" id="quote-faq-answer-1"><p>Yes. The initial conversation is a chance to understand your project and explore whether we may be a good fit. It doesn't commit you to proceeding.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="quote-faq-answer-2">What if I don't know my budget yet?<i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                        <div class="faq-answer" id="quote-faq-answer-2"><p>That's completely fine. You can select “Not sure yet” or leave the budget blank. We can discuss your scope and priorities together.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="quote-faq-answer-3">Do I need plans before requesting a quote?<i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                        <div class="faq-answer" id="quote-faq-answer-3"><p>No. Share what you know so far. If plans or other information are needed, we'll explain that during the conversation.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="quote-faq-answer-4">Which locations do you cover?<i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                        <div class="faq-answer" id="quote-faq-answer-4"><p>Fortis is based in Melbourne and considers selected projects across Victoria. Include the project suburb or postcode and our team can confirm whether we cover it.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="logo footer-logo">
+                        <img src="assets/img/logo.svg" alt="" class="footer-logo-img">
+                        <div class="logo-text"><h1>FORTIS</h1><span>CONSTRUCTION</span></div>
+                    </a>
+                    <p class="footer-desc">Thoughtful construction. Lasting quality. Residential and commercial spaces, built around you.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Fortis</a></li>
+                        <li><a href="services.html">Our services</a></li>
+                        <li><a href="projects.html">Our projects</a></li>
+                        <li><a href="contact.html">Get in touch</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">What we do</h4>
+                    <ul class="footer-links">
+                        <li><a href="service-detail.html#residential">Residential construction</a></li>
+                        <li><a href="service-detail.html#commercial">Commercial construction</a></li>
+                        <li><a href="service-detail.html#renovations">Renovations &amp; extensions</a></li>
+                        <li><a href="service-detail.html#interior-fitouts">Architecture coordination</a></li>
+                        <li><a href="service-detail.html#project-management">Project management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Start a conversation</h4>
+                    <ul class="footer-contact">
+                        <li><a href="tel:0390000000">03 9000 0000</a></li>
+                        <li><a href="mailto:hello@fortisconstruction.example">hello@fortisconstruction.example</a></li>
+                        <li>Melbourne, Victoria, Australia</li>
+                        <li class="contact-note">Contact details and service areas are placeholders.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p class="copyright">© 2026 Fortis Construction</p>
+                    <p class="disclaimer">Website concept. All project stories and imagery are illustrative sample content, not a record of completed Fortis work.</p>
+                </div>
+                <div class="footer-bottom-right"><a href="#" class="privacy-link">Privacy policy</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/quote.js"></script>
+</body>
+</html>

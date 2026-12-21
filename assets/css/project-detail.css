@@ -1,0 +1,145 @@
+.main-header .close-menu-btn,
+.main-header .mobile-toggle {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+    color: var(--primary-dark);
+    font-size: 26px;
+    line-height: 1;
+    appearance: none;
+    -webkit-appearance: none;
+    box-shadow: none;
+}
+
+.project-detail-page .detail-intro {
+    padding-bottom: 62px;
+}
+
+.project-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 0 0 25px;
+}
+
+.project-fact {
+    padding: 7px 11px;
+    color: #4b5563;
+    background: #f5f6f2;
+    font-size: 11px;
+}
+
+.project-story-section {
+    padding: 62px 0;
+    background: #f5f6f2;
+}
+
+.project-story-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    gap: clamp(40px, 8vw, 110px);
+}
+
+.project-story-grid h3,
+.project-principles-section .detail-section-heading h3 {
+    max-width: 490px;
+    margin-top: 13px;
+    font-size: 32px;
+    line-height: 1.15;
+    font-weight: 500;
+    letter-spacing: -0.8px;
+}
+
+.project-story-copy p {
+    color: var(--text-gray);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.project-story-copy p + p {
+    margin-top: 15px;
+}
+
+.project-principles-section {
+    padding: 62px 0 70px;
+}
+
+.project-principles-section .detail-section-heading {
+    margin-bottom: 27px;
+}
+
+.project-principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.project-principle {
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+}
+
+.project-principle > span {
+    color: #65a30d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.project-principle h4 {
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.project-principle p {
+    margin-top: 8px;
+    color: var(--text-gray);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.project-illustrative-note {
+    margin-top: 22px;
+    color: #9ca3af;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.project-detail-page .detail-cta {
+    padding: 0 0 70px;
+}
+
+.project-detail-page .detail-cta .cta-box {
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 768px) {
+    .project-detail-page .detail-intro {
+        padding-bottom: 42px;
+    }
+
+    .project-story-section {
+        padding: 45px 0;
+    }
+
+    .project-story-grid,
+    .project-principles-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-story-grid h3,
+    .project-principles-section .detail-section-heading h3 {
+        font-size: 27px;
+    }
+
+    .project-principles-section {
+        padding: 48px 0;
+    }
+
+    .project-detail-page .detail-cta {
+        padding-bottom: 55px;
+    }
+}

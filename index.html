@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortis Construction</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Responsive Styles -->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-left">
+                <span>Residential & commercial construction - Melbourne, VIC</span>
+            </div>
+            <div class="top-right">
+                <span>hello@fortisconstruction.example</span>
+                <span class="divider">|</span>
+                <span>03 9000 0000 - Sample contact details</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header (Sticky) -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <!-- Main Desktop Logo -->
+            <a href="#" class="logo">
+                <img src="assets/img/logo.svg" alt="Fortis Logo" class="header-logo-img">
+                <div class="logo-text">
+                    <h1>FORTIS</h1>
+                    <span>CONSTRUCTION</span>
+                </div>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navbar">
+                <!-- Mobile Menu Header -->
+                <div class="mobile-menu-header">
+                    <a href="#" class="logo">
+                        <img src="assets/img/logo.svg" alt="Fortis Logo" class="header-logo-img">
+                        <div class="logo-text">
+                            <h1>FORTIS</h1>
+                        </div>
+                    </a>
+                    <div class="close-menu-btn" id="close-menu-btn">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    
+                    <!-- Services Dropdown -->
+                    <li class="dropdown">
+                        <a href="services.html" class="dropbtn dropdown-toggle">
+                            <span>Services</span> 
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-content">
+                            <li><a href="service-detail.html#residential">Residential Construction</a></li>
+                            <li><a href="service-detail.html#commercial">Commercial Construction</a></li>
+                            <li><a href="service-detail.html#renovations">Renovations</a></li>
+                            <li><a href="service-detail.html#project-management">Project Management</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- CTA Button -->
+                <div class="header-cta">
+                    <a href="quote.html#quote-form" class="btn-quote">
+                        Request a free quote <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Mobile Hamburger Toggle -->
+            <div class="mobile-toggle" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Modern House">
+                </div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-tagline" data-aos="fade-up" data-aos-delay="100">
+                        <span class="dot"></span>
+                        Built on trust. Designed for life.
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                        Built with care.<br>
+                        Made to last.
+                    </h1>
+                    <p class="hero-text" data-aos="fade-up" data-aos-delay="300">
+                        Thoughtful residential and commercial construction.<br>
+                        Bringing your vision to life, across Melbourne and<br>
+                        beyond.
+                    </p>
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                        <a href="quote.html#quote-form" class="btn-primary">
+                            Start your project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#" class="btn-secondary">
+                            Explore our work <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-bottom-tags" data-aos="fade-right" data-aos-delay="500">
+                    <span>RESIDENTIAL</span>
+                    <span class="slash">/</span>
+                    <span>COMMERCIAL</span>
+                    <span class="slash">/</span>
+                    <span>RENOVATIONS</span>
+                </div>
+                <div class="hero-floating-card" data-aos="fade-left" data-aos-delay="600">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Construction Material">
+                    </div>
+                    <div class="card-footer">
+                        <div>
+                            <span class="card-label">IN THE DOING</span>
+                            <p>Quality you can feel.</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-header-row">
+                <div class="about-title-area" data-aos="fade-up">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        About Fortis
+                    </div>
+                    <h2 class="section-title">
+                        Building confidence.<br>
+                        One project at a time.
+                    </h2>
+                </div>
+                <div class="about-header-text" data-aos="fade-up" data-aos-delay="200">
+                    <p>Good construction is about more than what you see.<br>
+                    It's the care, coordination and people behind it.</p>
+                </div>
+            </div>
+
+            <div class="about-main-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <div class="img-large">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Interior view">
+                    </div>
+                    <div class="img-small-top">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Worker">
+                    </div>
+                    <div class="img-small-bottom">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Details">
+                    </div>
+                </div>
+
+                <div class="about-content" data-aos="fade-left" data-aos-delay="200">
+                    <span class="content-subtitle">FORTIS CONSTRUCTION</span>
+                    <h3 class="content-title">A considered approach to better building.</h3>
+                    <p class="content-text">
+                        We bring practical thinking and a detail-led approach to homes, workplaces and spaces that matter. From early ideas to final handover, we work alongside you and your design team to make the building journey feel clear and well managed.
+                    </p>
+                    <p class="content-text">
+                        New builds, thoughtful renovations or commercial transformations — our focus stays the same: honest communication and work built to last.
+                    </p>
+                    <div class="about-buttons">
+                        <a href="#" class="btn-dark">
+                            Meet Fortis <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <a href="#" class="btn-outline">
+                            How we work <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE SECTION -->
+    <section class="expertise-section">
+        <div class="container">
+            <div class="expertise-header-row">
+                <div class="expertise-title-area" data-aos="fade-up">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        Our expertise
+                    </div>
+                    <h2 class="section-title">
+                        Built around your vision.
+                    </h2>
+                </div>
+                <div class="expertise-header-text" data-aos="fade-up" data-aos-delay="200">
+                    <p>From the first sketch to the last finishing touch, the<br>right expertise makes all the difference.</p>
+                </div>
+            </div>
+
+            <div class="expertise-grid">
+                <a href="service-detail.html#residential" class="expertise-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Residential construction">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Residential construction</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>Homes shaped around the way you live. Custom builds with care, from the ground up.</p>
+                    </div>
+                </a>
+                <a href="service-detail.html#commercial" class="expertise-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commercial construction">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Commercial construction</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>Purposeful workplaces and commercial spaces that work as hard as your business.</p>
+                    </div>
+                </a>
+                <a href="service-detail.html#renovations" class="expertise-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Renovations and extensions">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Renovations & extensions</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>A new chapter for an existing space. Thoughtful upgrades, seamlessly connected.</p>
+                    </div>
+                </a>
+                <a href="service-detail.html#interior-fitouts" class="expertise-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Interior fit-outs">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Interior fit-outs</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>Carefully finished interiors designed to bring comfort, function and detail together.</p>
+                    </div>
+                </a>
+                <a href="service-detail.html#interior-fitouts" class="expertise-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Architecture coordination">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Architecture coordination</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>Keeping design, consultants and construction aligned from the first sketch onward.</p>
+                    </div>
+                </a>
+                <a href="service-detail.html#project-management" class="expertise-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Construction project management">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-title-row">
+                            <h3>Project management</h3>
+                            <i class="fa-solid fa-arrow-up-right-from-square card-icon"></i>
+                        </div>
+                        <p>Clear planning and communication to keep every stage moving smoothly.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="expertise-bottom-bar" data-aos="fade-up" data-aos-delay="400">
+                <p>Also with you for architecture coordination and project management.</p>
+                <a href="services.html" class="btn-outline-dark">
+                    Explore all services <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS TIMELINE SECTION -->
+    <section class="process-section">
+        <div class="container">
+            <div class="process-header-row">
+                <div class="process-title-area" data-aos="fade-up">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        Our process
+                    </div>
+                    <h2 class="section-title">
+                        Clear steps.<br>
+                        No unnecessary surprises.
+                    </h2>
+                </div>
+                <div class="process-header-text" data-aos="fade-up" data-aos-delay="200">
+                    <p>From the first conversation to the final walkthrough,<br>know what comes next and who is looking after it.</p>
+                </div>
+            </div>
+
+            <div class="process-timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="step-number">01</span>
+                        <h3 class="step-title">Discover</h3>
+                        <p class="step-text">We listen to your goals, explore the site and understand your priorities.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="step-number">02</span>
+                        <h3 class="step-title">Plan & price</h3>
+                        <p class="step-text">Scope, documentation, allowances and a clear build programme come together.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="step-number">03</span>
+                        <h3 class="step-title">Build & communicate</h3>
+                        <p class="step-text">A dedicated point of contact keeps you informed as your home takes shape.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="step-number">04</span>
+                        <h3 class="step-title">Handover & beyond</h3>
+                        <p class="step-text">A thorough walkthrough, practical guidance and a clear defects process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAY WE WORK SECTION -->
+    <section class="way-we-work-section">
+        <div class="container">
+            <div class="way-we-work-grid">
+                <div class="way-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Construction team reviewing plans">
+                </div>
+
+                <div class="way-content" data-aos="fade-left" data-aos-delay="200">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        The way we work
+                    </div>
+                    <h2 class="way-title">
+                        Good people. Clear<br>
+                        communication. Better outcomes.
+                    </h2>
+                    <p class="way-text">
+                        Building is a partnership. We make space for the right conversations, pay attention to the details and treat your project as a shared responsibility.
+                    </p>
+                    <ul class="way-checklist">
+                        <li><i class="fa-solid fa-check"></i> One clear point of contact</li>
+                        <li><i class="fa-solid fa-check"></i> Transparent scopes and documented decisions</li>
+                        <li><i class="fa-solid fa-check"></i> Care for your site, neighbours and future space</li>
+                    </ul>
+                    <a href="#" class="btn-outline mt-30">
+                        Our approach <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-header-row">
+                <div class="projects-title-area" data-aos="fade-up">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        Our projects
+                    </div>
+                    <h2 class="section-title">
+                        Spaces that speak<br>
+                        for themselves.
+                    </h2>
+                </div>
+                <div class="projects-header-right" data-aos="fade-up" data-aos-delay="200">
+                    <p>Different briefs. A shared attention to detail. Explore a<br>few possibilities from our illustrative project collection.</p>
+                    <div class="project-filters" role="group" aria-label="Filter projects">
+                        <button class="filter-btn active" type="button" data-project-filter="all" aria-pressed="true">All projects</button>
+                        <button class="filter-btn" type="button" data-project-filter="residential" aria-pressed="false">Residential</button>
+                        <button class="filter-btn" type="button" data-project-filter="commercial" aria-pressed="false">Commercial</button>
+                        <button class="filter-btn" type="button" data-project-filter="renovation" aria-pressed="false">Renovations</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card project-large" data-project-category="residential" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Brunswick Courtyard House">
+                        <span class="project-badge">Residential</span>
+                        <a href="project-detail.html#brunswick-project" class="project-arrow-btn" aria-label="View Brunswick Courtyard House"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-title-row">
+                            <h3>Brunswick Courtyard House</h3>
+                            <span class="project-year">2025</span>
+                        </div>
+                        <p>Brunswick, VIC &nbsp;/&nbsp; New home &nbsp;·&nbsp; 295 m²</p>
+                    </div>
+                </div>
+
+                <div class="project-right-column">
+                    <div class="project-card project-small" data-project-category="commercial" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Richmond Workplace">
+                            <span class="project-badge">Commercial</span>
+                            <a href="project-detail.html#richmond-workplace" class="project-arrow-btn" aria-label="View Richmond Workplace"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>Richmond Workplace</h3>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <p>Richmond, VIC &nbsp;/&nbsp; Office fitout &nbsp;·&nbsp; 640 m²</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card project-small" data-project-category="renovation" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Carlton Terrace Renewal">
+                            <span class="project-badge">Renovation</span>
+                            <a href="project-detail.html#carlton-terrace" class="project-arrow-btn" aria-label="View Carlton Terrace Renewal"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>Carlton Terrace Renewal</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p>Carlton, VIC &nbsp;/&nbsp; Renovation & extension &nbsp;·&nbsp; 195 m²</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-bottom-bar" data-aos="fade-up" data-aos-delay="400">
+                <p>Concept project collection · Illustrative work, not completed Fortis projects.</p>
+                <a href="projects.html" class="btn-outline-dark">
+                    View all projects <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (SWIPER) -->
+    <section class="testimonials-slider-section">
+        <div class="container">
+            <div class="testimonials-header" data-aos="fade-up">
+                <div class="section-tagline">
+                    <span class="dot"></span>
+                    Client experiences
+                </div>
+                <h2 class="section-title">
+                    Built on trust.<br>
+                    Backed by results.
+                </h2>
+            </div>
+
+            <!-- Swiper Container -->
+            <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Card 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Working with Fortis was an absolute breeze. They took our vision and turned it into reality. The attention to detail was outstanding."</p>
+                            <div class="reviewer-info"><span>- David, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Fortis handled our office fitout perfectly. Minimal disruption and a fantastic outcome. Highly recommended!"</p>
+                            <div class="reviewer-info"><span>- James, Business Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The team's transparency with pricing and timelines gave us total peace of mind. They truly care about the quality of their work."</p>
+                            <div class="reviewer-info"><span>- Emily, Property Investor</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Professional, reliable, and incredibly skilled. They made the whole process easy and stress-free."</p>
+                            <div class="reviewer-info"><span>- Michael, Developer</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"From the initial consultation to the final walkthrough, the Fortis team was exceptional. They delivered exactly what we envisioned."</p>
+                            <div class="reviewer-info"><span>- Jessica, Architect</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The renovation exceeded all our expectations. The team's craftsmanship and dedication to quality are truly second to none."</p>
+                            <div class="reviewer-info"><span>- Sarah, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The Fortis team kept us informed at every stage and delivered a beautiful home renovation on schedule."</p>
+                            <div class="reviewer-info"><span>- Daniel, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Our new kitchen is both practical and stunning. The workmanship and care from the whole crew were excellent."</p>
+                            <div class="reviewer-info"><span>- Olivia, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"A dependable contractor from the first meeting to handover. The finished extension feels like it was always part of our home."</p>
+                            <div class="reviewer-info"><span>- Ryan, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 10 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"They transformed our outdated workspace into a bright, welcoming office. The project was well managed and finished on time."</p>
+                            <div class="reviewer-info"><span>- Sophia, Office Manager</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 11 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Clear communication, thoughtful advice, and exceptional results. I would happily work with Fortis again."</p>
+                            <div class="reviewer-info"><span>- Alex, Property Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 12 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The team coordinated every detail of our commercial fitout and made a complicated project feel straightforward."</p>
+                            <div class="reviewer-info"><span>- Natalie, Business Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 13 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Our bathroom renovation looks fantastic. The crew was respectful, tidy, and took real pride in their work."</p>
+                            <div class="reviewer-info"><span>- Ben, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 14 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Fortis delivered a high-quality finish and kept the project moving smoothly. The whole experience exceeded our expectations."</p>
+                            <div class="reviewer-info"><span>- Priya, Property Investor</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 15 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"From planning through completion, the team was professional and responsive. Our retail space is exactly what we envisioned."</p>
+                            <div class="reviewer-info"><span>- Mark, Retail Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 16 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"They listened to what mattered to us and made smart suggestions along the way. We love the final result."</p>
+                            <div class="reviewer-info"><span>- Chloe, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 17 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Reliable, skilled, and easy to work with. Fortis completed our renovation with impressive attention to detail."</p>
+                            <div class="reviewer-info"><span>- Andrew, Developer</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 18 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The process was organized and transparent, and the quality of the finished work is outstanding. We couldn't be happier."</p>
+                            <div class="reviewer-info"><span>- Grace, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 19 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Our renovation was completed with care and precision. The team made sure everything was right before handing it over."</p>
+                            <div class="reviewer-info"><span>- Peter, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 20 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The extension has given our family the space we needed. The craftsmanship is excellent and the team was wonderful."</p>
+                            <div class="reviewer-info"><span>- Hannah, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 21 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"Fortis handled our project with professionalism and care. The finished space is practical, polished, and built to last."</p>
+                            <div class="reviewer-info"><span>- Zoe, Business Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 22 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"We appreciated the honest advice and regular updates. The result is a beautifully finished home that suits us perfectly."</p>
+                            <div class="reviewer-info"><span>- Liam, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 23 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The project was delivered on time and the workmanship was excellent. I recommend Fortis to anyone planning a renovation."</p>
+                            <div class="reviewer-info"><span>- Maya, Property Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 24 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"A great team that takes pride in doing things properly. Our new space looks incredible and works perfectly for our business."</p>
+                            <div class="reviewer-info"><span>- Tom, Business Owner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 25 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"The team was considerate, punctual, and detail-oriented throughout our project. We are thrilled with the transformation."</p>
+                            <div class="reviewer-info"><span>- Ella, Homeowner</span></div>
+                        </div>
+                    </div>
+                    <!-- Card 26 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">“</div>
+                            <div class="reviewer-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Client"></div>
+                            <p class="review-text">"From the first quote to the final walkthrough, everything was handled professionally. The quality speaks for itself."</p>
+                            <div class="reviewer-info"><span>- Chris, Architect</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-header-row">
+                <div class="faq-title-area" data-aos="fade-up">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        Good to know
+                    </div>
+                    <h2 class="section-title">
+                        A little more clarity.
+                    </h2>
+                </div>
+                <div class="faq-header-text" data-aos="fade-up" data-aos-delay="200">
+                    <p>Every project starts with questions. Here are a few of<br>the things we're often asked.</p>
+                </div>
+            </div>
+
+            <div class="faq-accordion" data-aos="fade-up" data-aos-delay="300">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        Can you help before I have plans?
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+                    <div class="faq-answer" style="max-height: 200px;">
+                        <p>Absolutely. We can discuss your site, priorities and indicative budget, then help map a practical pathway with the right design consultants.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Which areas do you service?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We primarily service the Melbourne metropolitan area and surrounding regional Victoria. Contact us to discuss your specific location.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do you keep me informed during construction?
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You will have a dedicated point of contact. We provide regular progress updates, scheduled site meetings, and a transparent communication channel throughout the build.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box" data-aos="zoom-in" data-aos-delay="100">
+                <div class="cta-content">
+                    <div class="section-tagline">
+                        <span class="dot"></span>
+                        Let's build something lasting
+                    </div>
+                    <h2 class="cta-title">Your next chapter starts here.</h2>
+                    <p class="cta-text">Tell us what you have in mind. We'll help you find a considered way forward.</p>
+                </div>
+                <div class="cta-button-area">
+                    <a href="quote.html#quote-form" class="btn-primary-dark">
+                        Request a free quote <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <img src="assets/img/logo.svg" alt="Fortis Logo" class="footer-logo-img">
+                        <div class="logo-text">
+                            <h1>FORTIS</h1>
+                            <span>CONSTRUCTION</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Thoughtful construction. Lasting quality. Residential<br>
+                        and commercial spaces, built around you.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="about.html">About Fortis</a></li>
+                        <li><a href="services.html">Our services</a></li>
+                        <li><a href="projects.html">Our projects</a></li>
+                        <li><a href="contact.html">Get in touch</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">What we do</h4>
+                    <ul class="footer-links">
+                        <li><a href="service-detail.html#residential">Residential construction</a></li>
+                        <li><a href="service-detail.html#commercial">Commercial construction</a></li>
+                        <li><a href="service-detail.html#renovations">Renovations & extensions</a></li>
+                        <li><a href="service-detail.html#interior-fitouts">Architecture coordination</a></li>
+                        <li><a href="service-detail.html#project-management">Project management</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Start a conversation</h4>
+                    <ul class="footer-contact">
+                        <li><a href="tel:0390000000">03 9000 0000</a></li>
+                        <li><a href="mailto:hello@fortisconstruction.example">hello@fortisconstruction.example</a></li>
+                        <li>Melbourne, Victoria, Australia</li>
+                        <li class="contact-note">Contact details and service areas are placeholders.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p class="copyright">© 2026 Fortis Construction</p>
+                    <p class="disclaimer">Website concept. All project stories and imagery are illustrative sample content, not a record of completed Fortis work.</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <a href="#" class="privacy-link">Privacy policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Swiper JS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Main JS Script -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Project JS Script -->
+     <script src="assets/js/projects.js"></script>
+</body>
+</html>
