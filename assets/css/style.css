@@ -15,7 +15,9 @@
 
 body {
     background-color: var(--white);
-    overflow-x: hidden;
+    /* Keep horizontal overflow clipped without creating a scroll container;
+       scroll containers can prevent the sticky header from sticking. */
+    overflow-x: clip;
 }
 
 ul { list-style: none; padding: 0; margin: 0; background: transparent; }
